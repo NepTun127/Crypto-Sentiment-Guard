@@ -1,0 +1,23 @@
+[
+    {
+        "timestamp": "2026-01-03 09:17:57",
+        "coin": "SOL",
+        "entry": 150.0,
+        "stop": 148.0,
+        "volume": 22.5
+    },
+    {
+        "timestamp": "2026-01-03 11:09:12",
+        "coin": "SOL",
+        "entry": 155.0,
+        "stop": 147.0,
+        "volume": 5.81
+    },
+    {
+        "timestamp": "2026-01-05 18:25:01",
+        "coin": "BTC",
+        "entry": 1009.0,
+        "stop": 1007.0,
+        "volume": 151.35
+    }
+]
